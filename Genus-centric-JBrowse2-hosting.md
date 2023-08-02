@@ -6,3 +6,5 @@ Latest (currently) jbrowse2 code is unzipped into a version-specific folder: /va
 within that folder, make a subfolder to contain the config for your genus, e.g. vigna then inside the vigna folder, you can construct a config based on datastore contents as:
 
 lis-autocontent populate-jbrowse2 --jbrowse_url https://vigna.legumeinfo.org/tools/jbrowse2/ --jbrowse_out . --taxa_list vigna.yml
+
+Note that you'll want to have an updated clone of the datastore-metadata repo accessible (ie in the current folder if invoked as above) 
